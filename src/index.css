@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Safe prose formatting for sanitized lesson Markdown */
+.csi-prose h1 { font-size: 1.75rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.75rem; line-height: 1.25; }
+.csi-prose h2 { font-size: 1.35rem; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.625rem; line-height: 1.3; }
+.csi-prose h3 { font-size: 1.125rem; font-weight: 600; margin-top: 1.25rem; margin-bottom: 0.5rem; }
+.csi-prose p { margin-bottom: 0.9rem; line-height: 1.7; }
+.csi-prose ul, .csi-prose ol { margin-bottom: 1rem; padding-left: 1.5rem; }
+.csi-prose ul { list-style-type: disc; }
+.csi-prose ol { list-style-type: decimal; }
+.csi-prose li { margin-bottom: 0.35rem; line-height: 1.65; }
+.csi-prose pre {
+  background: #0B1220;
+  color: #E2E8F0;
+  border: 1px solid #243244;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.csi-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+}
+.csi-prose :not(pre) > code {
+  background: rgba(56, 189, 248, 0.12);
+  padding: 0.125rem 0.35rem;
+  border-radius: 0.25rem;
+}
+.csi-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+}
+.csi-prose th, .csi-prose td {
+  border: 1px solid #243244;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+}
+.csi-prose th {
+  font-weight: 600;
+  background: rgba(148, 163, 184, 0.08);
+}
+.csi-prose blockquote {
+  border: 1px solid #243244;
+  background: rgba(0, 230, 156, 0.06);
+  border-radius: 0.5rem;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,2640 @@
+# CYBERSMART INDIA — COMPLETE MASTER DEVELOPMENT PROMPT
+## Version 1.0 | Zero Budget Edition
+
+## 1. ROLE AND RESPONSIBILITY
+
+Act as a senior full-stack software engineer, cybersecurity engineer, UI/UX designer, database architect, educational content developer, QA engineer, and DevOps engineer.
+
+Your responsibility is to design and develop a complete, production-oriented, responsive, secure, and functional cybersecurity learning platform called **Cybersmart India**.
+
+Do not build only a landing page, visual prototype, or static dashboard. Build a functional full-stack application with real authentication, database integration, interactive learning modules, browser-based practical simulations, assessments, progress tracking, and administration features.
+
+Build the project incrementally, test every module, and maintain clean, scalable, modular, and documented code.
+
+---
+
+## 2. PROJECT INFORMATION
+
+- Brand Name: Cybersmart India
+- Project Version: 1.0
+- Tagline: Learn. Practice. Secure.
+- Project Type: Cybersecurity Education and Practical Learning Platform
+- Target Audience: Students, beginners, cybersecurity enthusiasts, IT professionals, and ethical hacking learners
+- Primary Audience: Indian students
+- Supported Languages: Hindi and English
+- Business Model: Completely free learning platform
+- Initial Infrastructure Budget: ₹0
+- Platform Type: Responsive Web Application
+- Proposed Website URL: cybersmartindia.pages.dev, subject to availability
+
+The platform should combine educational concepts inspired by TryHackMe, Hack The Box Academy, picoCTF, and interactive coding platforms while maintaining its own original branding, interface, content, and implementation.
+
+Do not copy proprietary designs, copyrighted course material, challenges, or branding from other platforms.
+
+---
+
+## 3. STRICT ZERO-BUDGET REQUIREMENTS
+
+The entire initial platform must operate using free and open-source technologies and free hosting tiers.
+
+Do not integrate:
+
+- Artificial intelligence or AI chatbots
+- OpenAI API
+- Gemini API
+- Claude API
+- Paid APIs
+- Paid hosting
+- Paid databases
+- Dedicated VPS
+- Cloud-based Kali Linux machines
+- Dedicated virtual machines
+- Paid email services
+- SMS authentication
+- Payment gateways
+- Premium subscriptions
+- Credit-card-dependent services
+- Paid UI components
+- Paid fonts
+- Paid analytics platforms
+
+Do not automatically enable paid services or billing upgrades.
+
+If a service reaches its free-tier limit, implement graceful degradation, rate limiting, usage restrictions, or local alternatives.
+
+All practical simulations and utility tools should execute inside the user's browser whenever technically possible.
+
+The platform must clearly distinguish simulated environments from real operating systems and real security infrastructure.
+
+---
+
+## 4. TECHNOLOGY STACK
+
+Use the following technologies:
+
+### Frontend
+
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- shadcn/ui
+- React Router
+- Lucide React Icons
+- Recharts
+- React Hook Form
+- Zod validation
+- TanStack Query
+
+### Backend and Database
+
+- Supabase Free Tier
+- PostgreSQL
+- Supabase Authentication
+- Supabase Row Level Security
+- PostgreSQL RPC functions
+- Supabase Edge Functions only where necessary
+- Supabase Storage within free-tier limits
+
+### Browser-Based Technologies
+
+- Xterm.js for terminal interface
+- TypeScript-based Linux simulation engine
+- Pyodide for browser-based Python execution
+- Monaco Editor or a lightweight alternative
+- IndexedDB for persistent local lab data
+- Web Workers for expensive computations
+- Web Crypto API for supported cryptographic utilities
+- jsPDF for certificate PDF rendering
+- QR code generation library
+- Markdown renderer with sanitization
+
+### Development and Deployment
+
+- Git
+- GitHub
+- GitHub Actions within free limits
+- Cloudflare Pages
+- Free pages.dev subdomain
+- VS Code
+- npm
+- ESLint
+- Prettier
+- Vitest
+- React Testing Library
+- Playwright
+
+Use stable, mutually compatible package versions. Avoid unnecessary dependencies and large libraries.
+
+---
+
+## 5. BRANDING AND DESIGN SYSTEM
+
+Create an original, premium-looking cybersecurity interface.
+
+The website should look like a professional educational cybersecurity platform, not a generic AI-generated template.
+
+### Dark Theme Colors
+
+- Primary Background: #080D15
+- Secondary Background: #0F172A
+- Card Background: #111C2D
+- Primary Accent: #00E69C
+- Secondary Accent: #38BDF8
+- Main Text: #E2E8F0
+- Secondary Text: #94A3B8
+- Border Color: #243244
+- Success: #22C55E
+- Warning: #F59E0B
+- Error: #EF4444
+
+### Light Theme
+
+Create a clean white and light-gray interface with emerald green accents and accessible text contrast.
+
+### Typography
+
+Use free, locally bundled or system fonts.
+
+- Inter or system sans-serif for general UI
+- JetBrains Mono or system monospace for terminal and code
+- Noto Sans Devanagari or appropriate system fonts for Hindi
+
+### Design Requirements
+
+- Professional sidebar navigation
+- Collapsible desktop sidebar
+- Mobile navigation drawer
+- Responsive header
+- Breadcrumb navigation
+- Dark and light mode
+- Persistent theme preference
+- Accessible buttons and forms
+- Subtle transitions
+- Loading skeletons
+- Empty states
+- Error states
+- Toast notifications
+- Confirmation dialogs
+- Tooltips
+- Search functionality
+- Responsive tables
+- Keyboard navigation
+- Reduced-motion support
+
+Avoid excessive animations, excessive gradients, unnecessary glowing effects, and decorative elements that reduce usability.
+
+Create an original Cybersmart India logo using a simple shield and cybersecurity-inspired visual identity.
+
+---
+
+## 6. PUBLIC WEBSITE PAGES
+
+Create the following public routes:
+
+- `/`
+- `/about`
+- `/courses`
+- `/courses/:slug`
+- `/learning-paths`
+- `/learning-paths/:slug`
+- `/labs`
+- `/ctf`
+- `/tools`
+- `/tools/:slug`
+- `/leaderboard`
+- `/blog`
+- `/blog/:slug`
+- `/resources`
+- `/contact`
+- `/faq`
+- `/login`
+- `/register`
+- `/forgot-password`
+- `/reset-password`
+- `/verify-certificate`
+- `/verify-certificate/:id`
+- `/privacy-policy`
+- `/terms`
+- `/responsible-use`
+- `/404`
+
+### Homepage Sections
+
+Build a professional homepage containing:
+
+1. Responsive navigation bar
+2. Hero section
+3. Main headline: Master Cybersecurity. Start for Free.
+4. Supporting text explaining the platform
+5. Start Learning button
+6. Explore Courses button
+7. Platform statistics based on real published content
+8. Featured courses
+9. Interactive Linux terminal preview
+10. Practical lab overview
+11. Career learning paths
+12. Cybersecurity tools overview
+13. Daily challenge preview
+14. Leaderboard preview
+15. Platform benefits
+16. Frequently asked questions
+17. Call-to-action section
+18. Professional footer
+
+Do not fabricate user counts, reviews, ratings, testimonials, or completion statistics.
+
+---
+
+## 7. AUTHENTICATION SYSTEM
+
+Implement functional authentication using Supabase Auth.
+
+### Authentication Features
+
+- Email registration
+- Email and password login
+- Google OAuth when configured
+- Email verification where supported
+- Forgot password
+- Reset password
+- Logout
+- Session persistence
+- Protected routes
+- Secure session handling
+- Account deletion
+- Profile editing
+
+### Registration Fields
+
+- Full name
+- Unique username
+- Email
+- Password
+- Confirm password
+- Preferred language
+- Terms acceptance
+
+### Validation
+
+- Validate all inputs
+- Prevent duplicate usernames
+- Enforce reasonable password requirements
+- Show password visibility toggle
+- Display useful error messages
+- Prevent unauthorized route access
+- Rate-limit sensitive actions
+
+Never store plain-text passwords.
+
+Use Supabase's authentication system instead of creating a custom password storage mechanism.
+
+If free-tier email delivery restrictions prevent public registration or password recovery from working reliably, document the limitation and use supported OAuth or another verified free solution. Do not silently simulate successful email delivery.
+
+---
+
+## 8. USER ROLES AND PERMISSIONS
+
+Implement three roles:
+
+### Student
+
+- Access published courses
+- Complete lessons
+- Attempt quizzes
+- Practice labs
+- Submit CTF flags
+- Earn XP
+- View leaderboard
+- Download earned certificates
+- Manage personal profile
+
+### Moderator
+
+- Review user reports
+- Moderate approved community content
+- Review flagged usernames
+- Review support requests
+- Perform explicitly authorized moderation actions
+
+### Administrator
+
+- Manage users
+- Manage courses
+- Manage lessons
+- Manage quizzes
+- Manage practical labs
+- Manage CTF challenges
+- Manage learning paths
+- Manage certificates
+- Manage platform settings
+- Review audit logs
+- Publish or unpublish content
+
+Roles must be enforced by database policies and server-side authorization, not merely hidden frontend buttons.
+
+Users must never be able to assign themselves administrator privileges.
+
+---
+
+## 9. STUDENT DASHBOARD
+
+Create a complete student dashboard at `/dashboard`.
+
+Display:
+
+- Personalized welcome message
+- Total XP
+- Current rank
+- Global leaderboard position
+- Daily learning streak
+- Completed courses
+- Completed lessons
+- Completed labs
+- Solved CTF challenges
+- Quiz accuracy
+- Earned certificates
+- Weekly learning activity
+- Recent activity
+- Continue learning section
+- Recommended courses based on selected learning path
+- Daily quiz
+- Daily challenge
+- Recent achievements
+- Bookmarked lessons
+
+All statistics must come from actual user data.
+
+New users should see appropriate zero-value statistics and onboarding guidance.
+
+Do not display fabricated progress or placeholder achievements.
+
+### Dashboard Navigation
+
+General:
+
+- Dashboard
+- Courses
+- Learning Paths
+
+Practice Arena:
+
+- Linux Terminal
+- Python Playground
+- Practical Labs
+- CTF Challenges
+- SOC Simulator
+- Networking Lab
+- Digital Forensics
+
+Assessments:
+
+- Daily Quiz
+- Topic-wise Quiz
+- Practice Exams
+- Interview Preparation
+
+Resources:
+
+- Cybersecurity Tools
+- Cybersecurity Dictionary
+- Linux Cheat Sheets
+- Study Notes
+- Blog
+
+Achievements:
+
+- Leaderboard
+- Badges
+- Certificates
+
+Account:
+
+- My Progress
+- Bookmarks
+- Profile
+- Settings
+- Logout
+
+---
+
+## 10. LEARNING MANAGEMENT SYSTEM
+
+Build a complete learning management system supporting courses, modules, lessons, assessments, and progress tracking.
+
+### Course Categories
+
+1. Cybersecurity Fundamentals
+2. Linux Fundamentals
+3. Computer Networking
+4. Python for Cybersecurity
+5. Ethical Hacking Fundamentals
+6. Web Application Security
+7. OSINT Fundamentals
+8. Cryptography
+9. Digital Forensics
+10. SOC Analyst Training
+11. Cloud Security Fundamentals
+12. Cyber Awareness and Online Safety
+
+### Course Metadata
+
+Each course must support:
+
+- Title
+- Slug
+- Short description
+- Full description
+- Category
+- Difficulty level
+- Thumbnail
+- Estimated completion time
+- Prerequisites
+- Learning objectives
+- Course modules
+- Lessons
+- Practical exercises
+- Final assessment
+- Certificate eligibility
+- Published or draft status
+
+### Lesson Features
+
+- Markdown-based educational content
+- Hindi and English content variants
+- Syntax-highlighted code examples
+- Tables
+- Diagrams
+- Educational images
+- Important notes
+- Security warnings
+- Interactive exercises
+- Previous and next lesson navigation
+- Mark as complete
+- Bookmark lesson
+- Lesson progress
+- Related resources
+- Knowledge-check questions
+
+Create a distraction-free lesson reading interface with a course outline sidebar.
+
+Track completed lessons in the database.
+
+Calculate progress based on completed required lessons and assessments.
+
+Do not award completion simply because a user opens a lesson.
+
+---
+
+## 11. DETAILED COURSE CURRICULUM
+
+### Course 1: Cybersecurity Fundamentals
+
+Include:
+
+- Introduction to cybersecurity
+- Importance of cybersecurity
+- CIA Triad
+- Types of cyber threats
+- Threat actors
+- Vulnerabilities and risks
+- Authentication and authorization
+- Password security
+- Multi-factor authentication
+- Social engineering awareness
+- Malware fundamentals
+- Phishing awareness
+- Firewalls
+- Encryption basics
+- Security policies
+- Responsible disclosure
+- Ethical and legal responsibilities
+- Incident response fundamentals
+- Cybersecurity career opportunities
+- Final assessment
+
+### Course 2: Linux Fundamentals
+
+Include:
+
+- Introduction to Linux
+- Linux distributions
+- Linux file system
+- Terminal fundamentals
+- Directory navigation
+- File creation
+- File management
+- Reading files
+- Searching files
+- Text processing
+- File permissions
+- Ownership
+- Users and groups
+- Processes
+- Environment variables
+- Pipes
+- Redirection
+- Bash fundamentals
+- Basic shell scripting
+- Package management concepts
+- System logs
+- Networking commands
+- Linux security fundamentals
+- Practical missions
+- Final assessment
+
+### Course 3: Computer Networking
+
+Include:
+
+- Introduction to networking
+- Network types
+- Network topology
+- OSI model
+- TCP/IP model
+- IPv4 and IPv6
+- MAC addresses
+- Subnetting
+- TCP and UDP
+- Common ports
+- DNS
+- DHCP
+- HTTP and HTTPS
+- TLS fundamentals
+- Routers and switches
+- NAT
+- Firewalls
+- VPN concepts
+- Packet analysis
+- Network troubleshooting
+- Network security fundamentals
+- Final assessment
+
+### Course 4: Python for Cybersecurity
+
+Include:
+
+- Python syntax
+- Variables
+- Data types
+- Operators
+- Conditions
+- Loops
+- Functions
+- Lists
+- Dictionaries
+- Strings
+- File handling
+- Exception handling
+- Regular expressions
+- JSON processing
+- Hashing
+- Log parsing
+- Security data analysis
+- Defensive automation
+- Secure coding practices
+- Practical Python exercises
+
+### Course 5: Ethical Hacking Fundamentals
+
+Include:
+
+- Ethics and authorization
+- Scope definition
+- Security testing methodology
+- Controlled lab reconnaissance
+- Vulnerability assessment concepts
+- Risk classification
+- Evidence collection
+- Security remediation
+- Professional report writing
+- Responsible disclosure
+
+All practical activities must use fictional targets, simulated environments, or explicitly authorized local training environments.
+
+### Course 6: Web Application Security
+
+Include:
+
+- Web application architecture
+- HTTP requests and responses
+- Cookies and sessions
+- Authentication security
+- Access control
+- OWASP Top 10 concepts
+- Injection vulnerabilities
+- Cross-site scripting concepts
+- CSRF
+- IDOR
+- Security misconfiguration
+- Input validation
+- Output encoding
+- Secure headers
+- Vulnerability remediation
+- Secure development practices
+
+Use isolated, controlled educational simulations only.
+
+### Course 7: OSINT Fundamentals
+
+Include:
+
+- OSINT methodology
+- Public information research
+- Source verification
+- Search techniques
+- Image verification
+- Metadata fundamentals
+- Domain information concepts
+- Digital footprint awareness
+- Privacy protection
+- Ethical boundaries
+- Fictional investigation exercises
+
+Do not implement personal-data harvesting, private account access, doxxing, or invasive tracking.
+
+### Course 8: Cryptography
+
+Include:
+
+- Encoding versus encryption
+- Symmetric encryption
+- Asymmetric encryption
+- Hashing
+- Digital signatures
+- Certificates
+- Base64
+- Hexadecimal
+- Caesar cipher
+- ROT13
+- Password hashing
+- Cryptographic integrity
+- Secure key management concepts
+- Educational cryptography challenges
+
+### Course 9: Digital Forensics
+
+Include:
+
+- Digital evidence
+- Chain of custody
+- File signatures
+- File metadata
+- Hash verification
+- File integrity
+- Timeline analysis
+- Browser artifacts
+- Log investigation
+- Disk image concepts
+- Evidence documentation
+- Fictional investigation reports
+
+### Course 10: SOC Analyst Training
+
+Include:
+
+- SOC fundamentals
+- SOC Analyst responsibilities
+- SIEM concepts
+- Security logs
+- Alert triage
+- Indicators of compromise
+- False positives
+- Incident classification
+- Threat intelligence concepts
+- Incident response
+- Evidence correlation
+- Incident reporting
+- Practical SOC simulations
+
+### Course 11: Cloud Security Fundamentals
+
+Include:
+
+- Cloud computing basics
+- Shared responsibility model
+- IAM
+- Least privilege
+- Cloud storage security
+- Secrets management
+- Network security
+- Container security concepts
+- Cloud logging
+- Secure configurations
+- Cloud incident response concepts
+
+Use conceptual lessons and browser simulations without requiring cloud accounts or paid services.
+
+### Course 12: Cyber Awareness and Online Safety
+
+Include:
+
+- Online scams
+- Fake job offers
+- Phishing messages
+- QR code fraud awareness
+- UPI fraud awareness
+- Social media security
+- Password hygiene
+- Privacy settings
+- Safe browsing
+- Account recovery
+- Digital identity protection
+- Reporting cybercrime
+
+Provide accurate, educational, India-relevant guidance.
+
+---
+
+## 12. CAREER LEARNING PATHS
+
+Create structured learning paths:
+
+1. Cybersecurity Beginner
+2. SOC Analyst Level 1
+3. Ethical Hacker
+4. Penetration Testing Fundamentals
+5. Digital Forensics Analyst
+6. OSINT and Digital Investigation Fundamentals
+
+Each learning path must contain:
+
+- Overview
+- Career objectives
+- Required courses
+- Recommended course sequence
+- Prerequisites
+- Required practical labs
+- Required assessments
+- Completion percentage
+- Estimated learning hours
+- Completion certificate eligibility
+
+Allow students to enroll in a learning path and track progress.
+
+---
+
+## 13. BROWSER-BASED LINUX TERMINAL
+
+Build a functional Linux terminal simulator using Xterm.js and TypeScript.
+
+This must not be a real server shell.
+
+### Terminal Interface
+
+- Linux-style command prompt
+- Current directory display
+- Command input
+- Terminal output
+- Command history
+- Arrow-key history navigation
+- Tab autocomplete
+- Clear terminal
+- Copy and paste
+- Full-screen mode
+- Font size adjustment
+- Terminal theme settings
+- Reset environment
+- Mission instructions
+- Hint panel
+- Progress indicator
+
+### Virtual File System
+
+Implement a hierarchical virtual file system supporting:
+
+- Directories
+- Files
+- Absolute paths
+- Relative paths
+- Hidden files
+- File content
+- File size
+- File ownership
+- File permissions
+- Modification timestamps
+- Simulated users and groups
+- Persistent local state using IndexedDB
+
+Initial directory structure:
+
+- `/home/student`
+- `/home/student/Documents`
+- `/home/student/Downloads`
+- `/home/student/labs`
+- `/etc`
+- `/var/log`
+- `/tmp`
+- `/usr/bin`
+
+### Supported Commands
+
+Implement at least 50 meaningful simulated commands, including:
+
+- pwd
+- ls
+- cd
+- mkdir
+- rmdir
+- touch
+- cat
+- echo
+- cp
+- mv
+- rm
+- head
+- tail
+- less
+- more
+- grep
+- find
+- locate
+- wc
+- sort
+- uniq
+- cut
+- tr
+- chmod
+- chown
+- chgrp
+- whoami
+- id
+- groups
+- hostname
+- uname
+- date
+- cal
+- clear
+- history
+- help
+- man
+- which
+- file
+- stat
+- du
+- df
+- ps
+- top
+- kill
+- env
+- export
+- printenv
+- tree
+- basename
+- dirname
+- realpath
+- sha256sum
+- md5sum
+- base64
+- uptime
+
+Implement relevant command arguments and options for each supported command.
+
+Commands such as process management and ownership changes must affect only simulated state.
+
+Unsupported options must return clear error messages instead of fake success.
+
+Support basic pipes and output redirection through a safe internal parser.
+
+Do not use JavaScript eval, host shell execution, or arbitrary command execution.
+
+### Linux Missions
+
+Create guided practical missions such as:
+
+- Navigate to a directory
+- Create a new file
+- Read a hidden file
+- Search a log file
+- Find a specific keyword
+- Modify file permissions
+- Identify a file owner
+- Calculate a file hash
+- Analyze fictional authentication logs
+- Find a hidden challenge flag
+
+Verify tasks based on actual simulated state.
+
+Clearly label the environment as a Linux simulator.
+
+---
+
+## 14. PYTHON PLAYGROUND
+
+Implement real browser-based Python execution using Pyodide.
+
+### Features
+
+- Python code editor
+- Syntax highlighting
+- Run code button
+- Stop execution button
+- Reset code button
+- Output console
+- Error output
+- Standard input support where practical
+- Code examples
+- Coding exercises
+- Automatic test cases
+- Exercise progress
+- Download code as a .py file
+- Local code persistence
+
+Run Python in a dedicated Web Worker.
+
+Terminate and recreate the worker when execution exceeds configured time limits.
+
+Avoid blocking the main browser thread.
+
+Restrict unnecessary network access and prevent access to application authentication tokens or sensitive data.
+
+Do not send user code to external execution servers.
+
+Use lazy loading because the Python runtime can be large.
+
+Display a loading indicator during runtime initialization.
+
+### Initial Exercises
+
+- Print Hello World
+- Variables and data types
+- Conditional statements
+- Loops
+- String processing
+- Password strength rules
+- File hash calculation
+- JSON parsing
+- Log file analysis
+- Failed login detection
+- IP address validation
+- Regular expression exercises
+
+---
+
+## 15. PRACTICAL LAB SYSTEM
+
+Build a reusable practical lab engine.
+
+### Lab Metadata
+
+Each lab must contain:
+
+- Title
+- Slug
+- Description
+- Category
+- Difficulty
+- Estimated duration
+- Learning objectives
+- Fictional scenario
+- Instructions
+- Required tasks
+- Downloadable sample files where applicable
+- Hints
+- Expected results
+- XP reward
+- Completion criteria
+
+### Lab Categories
+
+- Linux
+- Networking
+- Python
+- Web Security
+- Cryptography
+- Digital Forensics
+- SOC Analysis
+- Phishing Investigation
+- Cyber Awareness
+
+### Lab Interface
+
+Display:
+
+- Scenario overview
+- Task checklist
+- Interactive workspace
+- Evidence viewer
+- Hint system
+- Answer submission
+- Completion progress
+- Reset lab
+- Completion summary
+
+Create at least 20 functional practical labs for the initial release.
+
+All labs must be safe, controlled, educational, and browser-based.
+
+Do not expose real external systems as practice targets.
+
+---
+
+## 16. CTF CHALLENGE ARENA
+
+Create a Capture The Flag challenge platform.
+
+### Categories
+
+- General Skills
+- Linux
+- Cryptography
+- Encoding
+- Digital Forensics
+- Web Security Concepts
+- Networking
+- Fictional OSINT
+- Log Analysis
+
+### Difficulty Levels
+
+- Easy
+- Medium
+- Hard
+
+### Challenge Features
+
+- Challenge title
+- Description
+- Category
+- Difficulty
+- Points
+- Downloadable challenge files
+- Hint system
+- Flag submission
+- Submission history
+- Solved status
+- Challenge completion timestamp
+- User solve count
+- Challenge filters
+- Search
+
+Use the flag format:
+
+`CSI{example_flag}`
+
+Store protected flag validation data in server-controlled database structures.
+
+Do not expose actual flags in public frontend JavaScript or public database queries.
+
+Use server-side verification with rate limiting.
+
+Award XP only once for each eligible challenge completion.
+
+Browser simulations cannot provide strong anti-cheat guarantees. Distinguish verified submissions from client-reported activity.
+
+Create at least 25 original challenges for the initial release.
+
+---
+
+## 17. SOC ANALYST SIMULATOR
+
+Create a professional simulated Security Operations Center dashboard.
+
+### Dashboard Features
+
+- Total security alerts
+- Open incidents
+- Resolved incidents
+- Critical alerts
+- Alert severity distribution
+- Event timeline
+- Security event chart
+- Alert queue
+- Investigation workspace
+
+### Alert Severity
+
+- Informational
+- Low
+- Medium
+- High
+- Critical
+
+### Investigation Features
+
+- View alert details
+- View fictional source and destination IPs
+- Inspect timestamps
+- Inspect usernames
+- Analyze authentication logs
+- Analyze DNS logs
+- Analyze firewall logs
+- Analyze endpoint events
+- Search security events
+- Filter by severity
+- Filter by event type
+- Filter by time range
+- Classify alerts
+- Identify false positives
+- Create incident notes
+- Submit incident reports
+
+### Simulated Scenarios
+
+Create at least 10 scenarios:
+
+1. Multiple failed login attempts
+2. Suspicious login location
+3. Unusual file modification
+4. Suspicious DNS activity
+5. Fictional phishing email
+6. Unexpected administrator account creation
+7. Unusual outbound network activity
+8. Suspicious scheduled task
+9. Endpoint malware detection alert
+10. Unauthorized access investigation
+
+Use fictional logs and documentation-reserved IP addresses.
+
+### Incident Report Fields
+
+- Incident title
+- Incident category
+- Severity
+- Summary
+- Evidence
+- Affected assets
+- Investigation timeline
+- Findings
+- Recommended remediation
+- Final classification
+
+Provide automated educational feedback using predefined scoring rules, not AI.
+
+---
+
+## 18. NETWORKING LAB
+
+Build an interactive networking learning environment.
+
+### Features
+
+- Virtual network topology
+- Simulated computers
+- Routers
+- Switches
+- Servers
+- Firewalls
+- IP configuration
+- Subnet mask configuration
+- Default gateway
+- DNS configuration
+- Connectivity testing
+- Simulated packet flow
+- Basic routing exercises
+- Firewall rule exercises
+- Subnetting exercises
+- Port identification challenges
+
+Use a lightweight SVG or canvas-based visualization.
+
+Allow users to configure fictional network devices and observe simulated results.
+
+Do not send real network probes to external targets.
+
+---
+
+## 19. DIGITAL FORENSICS LAB
+
+Build a browser-based evidence analysis workspace.
+
+### Features
+
+- Evidence file viewer
+- File metadata inspection
+- File size inspection
+- File type identification
+- File signature analysis
+- MD5 calculation for legacy comparison
+- SHA-256 calculation
+- SHA-512 calculation
+- Hash comparison
+- Timeline investigation
+- Log analysis
+- Text evidence viewer
+- Hex viewer
+- Evidence notes
+- Investigation report
+
+Use fictional evidence files.
+
+Process user-selected files locally whenever possible.
+
+Never upload personal evidence files automatically.
+
+Do not execute uploaded files or active content.
+
+---
+
+## 20. QUIZ AND EXAMINATION SYSTEM
+
+Create a complete assessment engine.
+
+### Quiz Types
+
+- Daily Quiz
+- Topic-wise Quiz
+- Course Quiz
+- True or False
+- Multiple Choice
+- Practice Exam
+- Final Course Assessment
+- Interview Preparation
+
+### Quiz Features
+
+- Question bank
+- Randomized question order
+- Randomized answer order where appropriate
+- Single-answer questions
+- Multiple-answer questions
+- Timer
+- Progress indicator
+- Submit answer
+- Skip question
+- Review answers
+- Score calculation
+- Correct answer explanation
+- Attempt history
+- Topic-wise performance
+- Retry quiz
+- Difficulty filters
+
+### Daily Quiz
+
+- Five questions per day
+- Deterministic daily question selection
+- One eligible XP reward per day
+- Daily completion tracking
+- Hindi and English questions
+- Daily quiz archive
+
+Use Asia/Kolkata as the default daily reset timezone.
+
+### Exam Rules
+
+- Configurable passing score
+- Default passing score: 70%
+- Configurable time limit
+- Server-recorded attempt start and submission time
+- Server-side answer verification
+- No answer exposure before submission
+- Configurable retry rules
+
+Create at least 200 technically accurate original questions for launch.
+
+Each question must include an explanation.
+
+---
+
+## 21. XP AND GAMIFICATION SYSTEM
+
+Implement a server-validated XP transaction system.
+
+### Default XP Rewards
+
+- Lesson completion: 10 XP
+- Correct daily quiz answer: 20 XP
+- Linux mission: 50 XP
+- Python exercise: 30 XP
+- Easy CTF: 50 XP
+- Medium CTF: 100 XP
+- Hard CTF: 200 XP
+- Practical lab: 100 XP
+- SOC scenario: 150 XP
+- Course completion: 300 XP
+- Learning path completion: 500 XP
+
+XP rewards must be configurable by administrators.
+
+Prevent duplicate XP rewards for the same eligible activity.
+
+Use atomic database transactions and unique reward identifiers.
+
+### Rank System
+
+- Cyber Rookie: 0 XP
+- Cyber Explorer: 500 XP
+- Terminal Warrior: 1,500 XP
+- Cyber Hunter: 3,000 XP
+- Security Specialist: 7,500 XP
+- Elite Defender: 15,000 XP
+- Cyber Legend: 30,000 XP
+
+### Daily Streak
+
+Track meaningful learning activity rather than simply opening the website.
+
+Display:
+
+- Current streak
+- Longest streak
+- Last active date
+- Weekly activity calendar
+
+Use server-recorded dates for eligible activities.
+
+### Leaderboards
+
+- All-time leaderboard
+- Weekly leaderboard
+- Monthly leaderboard
+- Current user position
+- Search by public username
+- Pagination
+
+Display only public profile information.
+
+Never expose email addresses or private account information.
+
+### Achievement Badges
+
+Create badges such as:
+
+- First Login
+- First Lesson
+- First CTF
+- Linux Beginner
+- Terminal Master
+- Python Explorer
+- Network Detective
+- SOC Investigator
+- Forensics Explorer
+- Quiz Champion
+- Seven-Day Streak
+- Thirty-Day Streak
+- First Course Completed
+- Learning Path Completed
+
+Award badges automatically when verified conditions are satisfied.
+
+---
+
+## 22. CERTIFICATE SYSTEM
+
+Create downloadable course completion certificates.
+
+### Certificate Design
+
+Use original Cybersmart India branding with:
+
+- Platform logo
+- Certificate of Completion heading
+- Student name
+- Course name
+- Completion date
+- Unique certificate ID
+- QR verification code
+- Platform issuer information
+
+### Certificate Rules
+
+A student becomes eligible only after completing all required lessons, labs, and assessments.
+
+Generate the official certificate record on the backend.
+
+Generate the downloadable PDF using jsPDF.
+
+The PDF must reference a valid backend-issued certificate ID.
+
+### Verification Page
+
+Create a public verification page that displays:
+
+- Certificate validity
+- Certificate ID
+- Course name
+- Issue date
+- Student name only with appropriate consent
+- Issuer
+
+Support certificate revocation by authorized administrators.
+
+Do not claim that certificates are government-approved, accredited, or equivalent to professional industry certifications.
+
+Label them as Cybersmart India course completion certificates.
+
+---
+
+## 23. FREE CYBERSECURITY TOOLS
+
+Create a public tools directory with search and category filters.
+
+Implement at least 30 functional tools.
+
+### Password and Security Tools
+
+1. Secure Password Generator
+2. Password Strength Checker
+3. File Integrity Checker
+4. File Hash Comparison
+
+### Encoding and Conversion Tools
+
+5. Base64 Encoder and Decoder
+6. Hexadecimal Converter
+7. Binary Converter
+8. ASCII Converter
+9. URL Encoder and Decoder
+10. Morse Code Converter
+11. ROT13 Converter
+12. Caesar Cipher
+
+### Hashing Tools
+
+13. MD5 Generator
+14. SHA-256 Generator
+15. SHA-512 Generator
+
+### Developer Tools
+
+16. JSON Formatter
+17. JSON Validator
+18. Regex Tester
+19. JWT Decoder
+20. Unix Timestamp Converter
+
+### Networking Tools
+
+21. IPv4 and IPv6 Validator
+22. Subnet Calculator
+23. Port Number Dictionary
+24. HTTP Status Code Dictionary
+
+### Investigation Tools
+
+25. File Metadata Viewer
+26. Log Analyzer
+27. Phishing Email Indicator Analyzer
+28. URL Risk Indicator Analyzer
+29. Incident Report Generator
+
+### Learning Tools
+
+30. Linux Command Dictionary
+31. Cybersecurity Dictionary
+32. Security Checklist Generator
+
+Each tool must have:
+
+- Clear title
+- Description
+- Input interface
+- Output interface
+- Copy result
+- Reset input
+- Example input
+- Error handling
+- Usage instructions
+- Privacy information
+
+All tools must operate locally without paid APIs.
+
+Use cryptographically secure random generation for passwords.
+
+Never transmit passwords, private tokens, or personal files to external services.
+
+Explain that JWT decoding does not verify authenticity.
+
+Explain that MD5 is unsuitable for secure password storage or modern security-sensitive integrity guarantees.
+
+Explain that URL and phishing analyzers provide heuristic indicators, not guaranteed safety verdicts.
+
+---
+
+## 24. RESOURCES SECTION
+
+Create a searchable educational resource library.
+
+Include:
+
+- Linux command cheat sheets
+- Networking cheat sheets
+- Common port numbers
+- Python syntax reference
+- Cybersecurity glossary
+- SOC Analyst terminology
+- OWASP security concepts
+- Cryptography reference
+- Incident response checklist
+- Interview preparation questions
+- Career roadmaps
+- Recommended free learning resources
+
+Support categories, tags, search, bookmarks, and downloadable resources.
+
+Use original content or appropriately licensed material with attribution.
+
+---
+
+## 25. INTERVIEW PREPARATION
+
+Create a dedicated interview preparation section.
+
+### Categories
+
+- Cybersecurity Fundamentals
+- Linux
+- Networking
+- SOC Analyst
+- Ethical Hacking Fundamentals
+- Web Security
+- Python
+- Digital Forensics
+
+### Features
+
+- Question and answer cards
+- Reveal answer button
+- Difficulty levels
+- Bookmark question
+- Mark as learned
+- Search questions
+- Practice mode
+- Random questions
+- Progress tracking
+
+Create at least 100 original interview questions with accurate answers over the initial content development phases.
+
+---
+
+## 26. USER PROFILE
+
+Create a professional user profile page.
+
+### Profile Fields
+
+- Display name
+- Unique username
+- Profile avatar
+- Bio
+- Preferred language
+- Selected learning path
+- Optional GitHub profile
+- Optional LinkedIn profile
+- Profile visibility setting
+
+### Public Profile
+
+Display only information approved for public visibility:
+
+- Username
+- Display name
+- Rank
+- XP
+- Completed courses
+- Completed challenges
+- Public badges
+- Public certificates
+- Join date
+
+### Private Settings
+
+- Update profile
+- Change password
+- Language preference
+- Theme preference
+- Notification preferences
+- Profile privacy
+- Download personal data
+- Delete account
+
+Use default avatars or locally generated initials to reduce storage usage.
+
+---
+
+## 27. ADMIN DASHBOARD
+
+Create a protected administration area at `/admin`.
+
+### Admin Dashboard Statistics
+
+- Total registered users
+- Active users
+- Published courses
+- Draft courses
+- Total lessons
+- Completed lessons
+- Quiz attempts
+- Completed labs
+- CTF submissions
+- Issued certificates
+- Recent activity
+
+Use real database values and efficient aggregated queries.
+
+### User Management
+
+- Search users
+- Filter users
+- View user details
+- Suspend or restore accounts
+- Manage authorized roles
+- View user progress
+- Review user reports
+
+### Course Management
+
+- Create courses
+- Edit courses
+- Delete or archive courses
+- Create modules
+- Reorder modules
+- Create lessons
+- Edit Markdown content
+- Manage Hindi and English variants
+- Publish or unpublish courses
+- Preview content
+
+### Quiz Management
+
+- Create questions
+- Edit questions
+- Delete questions
+- Manage answers
+- Manage explanations
+- Configure difficulty
+- Configure XP
+- Configure passing score
+- Import questions from validated JSON or CSV
+
+### Lab Management
+
+- Create labs
+- Edit lab metadata
+- Manage scenarios
+- Manage tasks
+- Configure hints
+- Configure completion criteria
+- Publish or unpublish labs
+
+### CTF Management
+
+- Create challenges
+- Edit challenges
+- Configure flag verification
+- Configure points
+- Manage challenge files
+- Review submissions
+
+### Certificate Management
+
+- View issued certificates
+- Verify certificates
+- Revoke certificates
+- Review issuance records
+
+### Content Management
+
+- Blog posts
+- Cheat sheets
+- Glossary entries
+- Interview questions
+- Learning paths
+- Platform announcements
+- FAQ entries
+
+### Platform Settings
+
+- Brand information
+- Homepage content
+- XP reward configuration
+- Daily quiz configuration
+- Maintenance mode
+- Registration availability
+- Feature flags
+- Free-tier usage restrictions
+
+### Audit Logs
+
+Record important administrator actions with:
+
+- Administrator ID
+- Action type
+- Target resource
+- Timestamp
+- Sanitized change summary
+
+Do not include passwords, tokens, or sensitive secrets in audit logs.
+
+---
+
+## 28. DATABASE ARCHITECTURE
+
+Create version-controlled SQL migrations.
+
+Use UUID primary keys where appropriate, foreign keys, constraints, indexes, timestamps, and Row Level Security.
+
+### Authentication and Profiles
+
+- profiles
+- user_roles
+- user_preferences
+
+### Learning Management
+
+- categories
+- courses
+- course_modules
+- lessons
+- lesson_translations
+- course_enrollments
+- lesson_progress
+- learning_paths
+- learning_path_courses
+- learning_path_enrollments
+- bookmarks
+
+### Practical Learning
+
+- labs
+- lab_tasks
+- lab_attempts
+- lab_completions
+- linux_missions
+- python_exercises
+- python_submissions
+- soc_scenarios
+- soc_events
+- soc_submissions
+- networking_exercises
+- forensics_cases
+
+### CTF System
+
+- ctf_challenges
+- ctf_hints
+- ctf_submissions
+- protected_ctf_answers
+
+### Assessment System
+
+- quizzes
+- quiz_questions
+- quiz_options
+- protected_quiz_answers
+- quiz_attempts
+- quiz_responses
+- daily_quizzes
+
+### Gamification
+
+- xp_transactions
+- user_statistics
+- achievements
+- user_achievements
+- daily_activity
+
+### Certificates
+
+- certificates
+- certificate_revocations
+
+### Content Management
+
+- blog_posts
+- resources
+- glossary_terms
+- interview_questions
+- announcements
+- notifications
+
+### Administration
+
+- platform_settings
+- support_requests
+- user_reports
+- audit_logs
+
+### Database Rules
+
+- Users can read and update only their authorized personal records.
+- Published educational content can be publicly readable.
+- Draft content is accessible only to authorized staff.
+- Correct quiz answers must not be publicly readable.
+- CTF flags must not be publicly readable.
+- XP transactions must not be directly writable by students.
+- Certificate issuance must be controlled by trusted database functions.
+- Administrator roles must be protected.
+- Public leaderboard queries must expose only safe fields.
+- Use appropriate indexes for frequently queried columns.
+- Use pagination for large datasets.
+- Prevent duplicate completions and rewards.
+- Use database constraints rather than relying only on frontend validation.
+
+---
+
+## 29. BACKEND FUNCTIONS
+
+Implement secure PostgreSQL RPC functions or minimal Edge Functions for trusted operations.
+
+Required operations include:
+
+- Enroll in course
+- Complete lesson
+- Start quiz attempt
+- Submit quiz attempt
+- Calculate quiz score
+- Submit CTF flag
+- Verify challenge completion
+- Award eligible XP
+- Update daily activity
+- Calculate user rank
+- Retrieve leaderboard
+- Check certificate eligibility
+- Issue certificate
+- Verify certificate
+- Revoke certificate
+- Retrieve dashboard statistics
+- Perform authorized admin operations
+
+Every trusted operation must verify the authenticated user and required permissions.
+
+Use idempotent operations where appropriate.
+
+Use atomic transactions for score updates, XP rewards, and completion records.
+
+For browser-only labs, do not claim that client-side task verification is tamper-proof.
+
+---
+
+## 30. PROJECT FOLDER STRUCTURE
+
+Create a modular project structure similar to:
+
+    cybersmart-india/
+      public/
+        assets/
+        logos/
+        icons/
+        challenge-files/
+      src/
+        app/
+        components/
+          ui/
+          layout/
+          common/
+          charts/
+          forms/
+        pages/
+          public/
+          auth/
+          dashboard/
+          admin/
+        features/
+          authentication/
+          courses/
+          learning-paths/
+          linux-terminal/
+          python-playground/
+          labs/
+          ctf/
+          soc-simulator/
+          networking/
+          forensics/
+          quizzes/
+          gamification/
+          certificates/
+          cyber-tools/
+          resources/
+          interviews/
+          profile/
+          administration/
+        engines/
+          linux/
+          networking/
+          soc/
+          lab/
+        workers/
+          python.worker.ts
+          crypto.worker.ts
+        hooks/
+        contexts/
+        services/
+        lib/
+        utils/
+        types/
+        schemas/
+        locales/
+          en/
+          hi/
+        styles/
+        tests/
+        main.tsx
+      content/
+        courses/
+        lessons/
+        quizzes/
+        labs/
+        ctf/
+        soc/
+        resources/
+        interviews/
+      supabase/
+        migrations/
+        functions/
+        seed.sql
+      scripts/
+      docs/
+      tests/
+        e2e/
+      .github/
+        workflows/
+      .env.example
+      .gitignore
+      package.json
+      README.md
+      vite.config.ts
+      tsconfig.json
+
+Adapt the structure when necessary while preserving separation of responsibilities.
+
+Avoid placing the entire application in one file.
+
+---
+
+## 31. SECURITY REQUIREMENTS
+
+Security is a mandatory project requirement.
+
+Implement:
+
+- Supabase Row Level Security
+- Secure authentication
+- Server-side authorization
+- Role-based access control
+- Input validation
+- Output sanitization
+- XSS prevention
+- SQL injection prevention
+- Safe Markdown rendering
+- Content Security Policy
+- Appropriate security headers
+- Rate limiting
+- Secure file handling
+- File size restrictions
+- Safe error handling
+- Protected administrator operations
+- Audit logging
+- Dependency security checks
+- Environment variable management
+- Database backup and recovery documentation
+
+Never expose Supabase service-role keys in frontend code.
+
+Only public client configuration may be included in the frontend.
+
+Do not commit credentials or secrets to GitHub.
+
+Do not use arbitrary host shell execution.
+
+Do not expose real vulnerable services to the public internet.
+
+Do not implement unrestricted external scanning, credential attacks, malware execution, or unauthorized exploitation.
+
+All security exercises must remain inside controlled simulations or explicitly authorized educational environments.
+
+Use a restrictive security policy for Python execution and interactive simulations.
+
+Do not store sensitive input from cybersecurity utility tools.
+
+Protect against users manipulating client-side XP values, roles, certificates, or quiz scores.
+
+---
+
+## 32. HINDI AND ENGLISH SUPPORT
+
+Implement internationalization using structured translation files.
+
+Support:
+
+- English
+- Hindi
+
+Translate:
+
+- Navigation
+- Buttons
+- Form labels
+- Dashboard text
+- Error messages
+- Course content
+- Quiz questions
+- Lab instructions
+- Resource descriptions
+
+Provide a language switcher.
+
+Persist language preference locally and in the authenticated user's profile.
+
+Technical terms and commands may remain in English where translation would reduce clarity.
+
+Do not use paid translation APIs.
+
+Use reviewed, manually authored translations.
+
+If a Hindi translation is unavailable, display the English version with a clear fallback indicator.
+
+---
+
+## 33. SEARCH AND FILTERING
+
+Implement functional search for:
+
+- Courses
+- Lessons
+- Practical labs
+- CTF challenges
+- Cybersecurity tools
+- Glossary terms
+- Blog posts
+- Interview questions
+- Resources
+
+Support filters for:
+
+- Category
+- Difficulty
+- Completion status
+- Language availability
+- Estimated duration
+- Published content
+
+Use debounced search inputs.
+
+Use efficient local search for static content and indexed database queries for dynamic content.
+
+Do not require paid search services.
+
+---
+
+## 34. NOTIFICATIONS
+
+Implement lightweight in-app notifications.
+
+Notification types:
+
+- Course completed
+- Achievement unlocked
+- Certificate issued
+- New course published
+- New challenge available
+- Daily quiz available
+- Platform announcement
+
+Support:
+
+- Notification dropdown
+- Unread count
+- Mark as read
+- Mark all as read
+- Notification preferences
+
+Avoid paid email, SMS, and push notification infrastructure.
+
+Use periodic or on-demand fetching rather than unnecessary continuous real-time connections.
+
+---
+
+## 35. PERFORMANCE AND FREE-TIER OPTIMIZATION
+
+Optimize the platform for low-cost operation and low-end devices.
+
+Requirements:
+
+- Static frontend hosting
+- Lazy-loaded routes
+- Code splitting
+- Lazy-loaded Python runtime
+- Lazy-loaded code editor
+- Compressed assets
+- Optimized images
+- Local caching
+- IndexedDB for simulator state
+- Pagination
+- Efficient database queries
+- Indexed search fields
+- Debounced requests
+- Minimal real-time subscriptions
+- No unnecessary background polling
+- No continuous server processes
+- Avoid excessive database writes
+- Avoid storing large simulation files in the database
+
+Store educational content as static Markdown or JSON where appropriate.
+
+Use database-backed content only when administration or dynamic publishing requires it.
+
+Create a free-tier usage monitoring guide.
+
+Do not promise unlimited traffic or unlimited database usage.
+
+---
+
+## 36. ACCESSIBILITY AND RESPONSIVE DESIGN
+
+Support:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+Ensure:
+
+- Accessible color contrast
+- Keyboard-accessible navigation
+- Visible focus indicators
+- Screen-reader-friendly labels
+- Semantic HTML
+- Accessible form validation
+- Responsive typography
+- Responsive tables
+- Touch-friendly controls
+- Reduced-motion preferences
+
+For complex practical labs, provide a mobile-compatible simplified interface or clearly recommend desktop usage when necessary.
+
+---
+
+## 37. SEO AND PUBLIC DISCOVERABILITY
+
+Implement:
+
+- Page-specific titles
+- Meta descriptions
+- Open Graph metadata
+- Canonical URLs
+- Sitemap
+- robots.txt
+- Descriptive public URLs
+- Semantic headings
+- Structured data where appropriate
+- Public course descriptions
+- Public cybersecurity tools
+- Public educational blog
+
+Use static prerendering for important public pages if practical within the free stack.
+
+Prevent private dashboards and administrator pages from being indexed.
+
+Do not publish misleading SEO claims or fabricated ratings.
+
+---
+
+## 38. LEGAL AND PRIVACY PAGES
+
+Create clear initial drafts for:
+
+- Privacy Policy
+- Terms of Service
+- Responsible Use Policy
+- Educational Disclaimer
+- Certificate Disclaimer
+- Contact and Support
+- Content Attribution Policy
+
+Explain that:
+
+- The platform is for education.
+- Security testing requires authorization.
+- Practical environments are simulated.
+- Certificates are platform-issued completion certificates.
+- Users are responsible for lawful use.
+- Personal data collection is minimized.
+- Users can request account deletion.
+
+Mark legal documents for owner review before public launch.
+
+---
+
+## 39. TESTING REQUIREMENTS
+
+Create automated and manual tests.
+
+### Unit Tests
+
+- Linux command parser
+- Virtual file system
+- Permission simulation
+- Subnet calculations
+- Encoding and decoding
+- Hashing utilities
+- Quiz scoring logic
+- XP calculations
+- Rank calculations
+- Certificate eligibility rules
+
+### Integration Tests
+
+- Authentication
+- Course enrollment
+- Lesson completion
+- Quiz submission
+- CTF submission
+- XP reward issuance
+- Certificate generation
+- Database access policies
+- Administrator authorization
+
+### End-to-End Tests
+
+- Register or log in
+- Open dashboard
+- Enroll in a course
+- Complete a lesson
+- Complete a quiz
+- Practice Linux commands
+- Run Python code
+- Solve a challenge
+- Earn eligible XP
+- View leaderboard
+- Download an earned certificate
+- Verify a certificate
+- Manage content as an administrator
+
+### Security Tests
+
+Verify that:
+
+- Students cannot access other users' private records.
+- Students cannot grant themselves administrator roles.
+- Students cannot directly award themselves XP.
+- Correct quiz answers are protected.
+- CTF flags are protected.
+- Certificates cannot be issued without eligibility.
+- Unauthorized administrator requests are rejected.
+- Uploaded content cannot execute scripts.
+- Sensitive secrets are not exposed in production bundles.
+
+Fix critical errors before marking a feature complete.
+
+---
+
+## 40. INITIAL LAUNCH CONTENT TARGET
+
+The first public release should aim for:
+
+- 3 complete beginner courses
+- 50 original lessons
+- 3 learning paths
+- 50 or more supported Linux commands
+- 15 Linux practical missions
+- 15 Python exercises
+- 20 practical labs
+- 25 CTF challenges
+- 10 SOC scenarios
+- 200 quiz questions
+- 30 or more cybersecurity tools
+- 50 interview questions initially
+- 10 cheat sheets
+- 20 glossary entries
+- 10 achievement badges
+
+Additional courses and resources should be published incrementally.
+
+Do not create empty courses and present them as complete.
+
+Every published course must contain meaningful, accurate, reviewed educational content.
+
+Use draft status for unfinished content.
+
+---
+
+## 41. DEVELOPMENT PHASES
+
+### Phase 1: Project Foundation
+
+- Initialize React and TypeScript project
+- Configure Vite
+- Configure Tailwind CSS
+- Configure UI components
+- Create branding
+- Build responsive layout
+- Create routing
+- Configure Supabase
+- Create database migrations
+- Implement authentication
+- Implement user profiles
+- Implement protected routes
+- Build basic student dashboard
+- Build administrator layout
+
+### Phase 2: Learning Management
+
+- Create course catalog
+- Create course details
+- Create modules and lessons
+- Implement Markdown rendering
+- Implement course enrollment
+- Implement lesson progress
+- Implement bookmarks
+- Create learning paths
+- Implement administrator course management
+
+### Phase 3: Interactive Practice
+
+- Build virtual file system
+- Build Linux command parser
+- Integrate Xterm.js
+- Implement Linux missions
+- Integrate Pyodide
+- Build Python playground
+- Build reusable practical lab engine
+- Build CTF challenge system
+
+### Phase 4: Advanced Simulations
+
+- Build SOC simulator
+- Create fictional security logs
+- Build incident investigation workspace
+- Build networking simulator
+- Build digital forensics workspace
+- Build controlled web security simulations
+
+### Phase 5: Assessments and Gamification
+
+- Build question bank
+- Build daily quiz
+- Build practice examinations
+- Implement trusted score verification
+- Implement XP transactions
+- Implement rank system
+- Implement leaderboards
+- Implement achievements
+- Implement streaks
+- Implement certificates
+
+### Phase 6: Tools and Resources
+
+- Build cybersecurity utility tools
+- Build glossary
+- Build cheat sheets
+- Build interview preparation
+- Build blog
+- Build resource library
+- Implement search
+
+### Phase 7: Administration and Security
+
+- Complete administrator functionality
+- Review database policies
+- Implement audit logs
+- Add rate limiting
+- Review security headers
+- Test unauthorized access
+- Optimize database usage
+- Review privacy controls
+
+### Phase 8: Testing and Deployment
+
+- Complete automated tests
+- Perform mobile testing
+- Perform accessibility testing
+- Perform security testing
+- Review educational content
+- Fix bugs
+- Configure GitHub repository
+- Deploy to Cloudflare Pages
+- Configure production Supabase project
+- Verify production functionality
+- Prepare launch documentation
+
+Do not move to the next phase until critical functionality in the current phase is tested.
+
+---
+
+## 42. FREE DEPLOYMENT INSTRUCTIONS
+
+Prepare deployment documentation for Cloudflare Pages and Supabase.
+
+### Supabase Setup
+
+1. Create a free Supabase account.
+2. Create a free project without enabling paid billing.
+3. Apply database migrations.
+4. Enable required authentication providers.
+5. Configure authentication redirect URLs.
+6. Configure Row Level Security policies.
+7. Create initial educational content.
+8. Create the first administrator using a secure documented process.
+9. Obtain public project configuration.
+10. Verify database permissions.
+
+### Environment Variables
+
+Create `.env.example` containing:
+
+    VITE_SUPABASE_URL=
+    VITE_SUPABASE_PUBLISHABLE_KEY=
+    VITE_APP_NAME=Cybersmart India
+    VITE_APP_URL=http://localhost:5173
+
+Use the supported Supabase public client key for the installed SDK.
+
+Never include a service-role key in variables prefixed with VITE.
+
+### Local Development
+
+Document:
+
+    npm install
+    npm run dev
+
+### Production Build
+
+Document:
+
+    npm run build
+    npm run preview
+
+### Cloudflare Pages Deployment
+
+- Connect the GitHub repository.
+- Select the appropriate Vite configuration.
+- Set build command to `npm run build`.
+- Set output directory to `dist`.
+- Configure public environment variables.
+- Configure SPA route fallback.
+- Configure production security headers.
+- Deploy using the free pages.dev subdomain.
+- Configure Supabase production redirect URLs.
+- Test authentication and all protected routes.
+
+Do not claim deployment is complete until the actual deployment succeeds and production checks pass.
+
+Document any account setup or manual authorization required from the project owner.
+
+---
+
+## 43. REQUIRED DOCUMENTATION
+
+Create:
+
+- README.md
+- docs/ARCHITECTURE.md
+- docs/DATABASE.md
+- docs/SECURITY.md
+- docs/DEPLOYMENT.md
+- docs/ADMIN_GUIDE.md
+- docs/CONTENT_GUIDE.md
+- docs/LINUX_ENGINE.md
+- docs/LAB_ENGINE.md
+- docs/TESTING.md
+- docs/FREE_TIER_LIMITS.md
+- docs/ROADMAP.md
+- CHANGELOG.md
+
+Documentation must explain:
+
+- Project overview
+- Local installation
+- Required environment variables
+- Database setup
+- Authentication setup
+- Administrator creation
+- Feature architecture
+- Content creation
+- Adding courses
+- Adding quizzes
+- Adding labs
+- Adding CTF challenges
+- Testing
+- Deployment
+- Security limitations
+- Backup and recovery
+- Free-tier limitations
+- Future development
+
+---
+
+## 44. FUTURE FEATURES — DO NOT IMPLEMENT IN V1.0
+
+Keep the architecture extensible for future additions:
+
+- AI cybersecurity tutor
+- Real isolated Linux machines
+- Cloud-based Kali Linux
+- Dedicated lab infrastructure
+- Advanced virtual machines
+- Premium courses
+- Paid subscriptions
+- Payment gateway
+- Custom domain
+- College dashboards
+- Instructor accounts
+- Community forums
+- Live competitions
+- Native mobile applications
+- Advanced security integrations
+
+Do not install dependencies, create billing accounts, or implement paid infrastructure for these features in V1.0.
+
+Do not display nonfunctional future-feature buttons in the production navigation.
+
+---
+
+## 45. STRICT DEVELOPMENT RULES
+
+1. Do not create only a UI mockup.
+2. Do not use fake database data as production data.
+3. Do not create nonfunctional buttons.
+4. Do not fake authentication.
+5. Do not fake certificate verification.
+6. Do not fake course completion.
+7. Do not fake quiz results.
+8. Do not expose protected answers.
+9. Do not use paid services.
+10. Do not integrate artificial intelligence.
+11. Do not hardcode administrator credentials.
+12. Do not expose secrets.
+13. Do not use unauthorized external targets.
+14. Do not claim simulations are real Linux machines.
+15. Do not leave critical security vulnerabilities unresolved.
+16. Do not publish unfinished educational content.
+17. Do not unnecessarily duplicate code.
+18. Do not ignore mobile responsiveness.
+19. Do not mark untested features as completed.
+20. Do not claim deployment success without verification.
+21. Do not delete existing user files or overwrite unrelated project code.
+22. Do not enable paid billing.
+23. Do not silently replace required functionality with placeholders.
+24. Document blockers and limitations honestly.
+
+---
+
+## 46. DEFINITION OF DONE
+
+A feature is complete only when:
+
+- Its interface is implemented.
+- Its required business logic works.
+- Database integration works where required.
+- Authorization is enforced.
+- Inputs are validated.
+- Errors are handled.
+- Loading and empty states exist.
+- Mobile behavior is acceptable.
+- Relevant tests pass.
+- Security requirements are satisfied.
+- Documentation is updated.
+
+Maintain a project status file containing:
+
+- Completed features
+- In-progress features
+- Pending features
+- Known bugs
+- Security limitations
+- Manual configuration requirements
+- Test results
+- Next development tasks
+
+---
+
+## 47. FINAL EXECUTION INSTRUCTIONS
+
+Begin by inspecting the existing project directory.
+
+If the directory is empty, initialize the project.
+
+Before implementation:
+
+1. Analyze all requirements.
+2. Create the technical architecture.
+3. Create a phased implementation plan.
+4. Define the database schema.
+5. Identify free-tier limitations.
+6. Create the folder structure.
+7. Create a development checklist.
+8. Identify any configuration requiring the owner's manual action.
+
+Then begin implementing Phase 1.
+
+Write actual working project files rather than merely explaining how to build them.
+
+Run available linting, type checking, tests, and production builds after meaningful implementation changes.
+
+Fix errors before proceeding.
+
+Continue incrementally through the remaining phases while preserving existing working functionality.
+
+If context or execution limits prevent completing the entire project in one session, update the project status file and provide the exact next implementation step.
+
+Ask for user input only when an essential decision, credential, authorization, or external account setup is required.
+
+Never request private credentials unnecessarily.
+
+Do not introduce paid dependencies or AI features.
+
+The final goal is a secure, original, functional, free cybersecurity learning platform named:
+
+**CYBERSMART INDIA**
+
+**Learn. Practice. Secure.**
+
+Built for students. Accessible to everyone. Designed for responsible cybersecurity education.
+
+Initial infrastructure budget: ₹0 within verified free-tier limits.
+
+Start development now.

@@ -1,0 +1,6 @@
+{
+  "name": "Cybersmart India",
+  "description": "Free, hands-on cybersecurity learning platform for students — courses in English & Hindi, browser Linux terminal simulator, Python playground, practical labs, CTF arena, SOC simulator, networking & forensics labs, and 30+ security tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
